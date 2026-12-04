@@ -26,20 +26,33 @@ RUN mv /usr/share/nginx/html/temp/manifests/* /usr/share/nginx/html/manifests/$T
     && mv /usr/share/nginx/html/temp/* /usr/share/nginx/html/plugin/$TAG/
 
 RUN rm /etc/nginx/conf.d/default.conf /etc/nginx/nginx.conf \
-    && chown -R nginx:nginx /usr/share/nginx/html \
-    && chown -R nginx:nginx /etc/nginx/conf.d \
-    && chown -R nginx:nginx /etc/nginx/templates \
-    && chown -R nginx:nginx /var/log/nginx \
-    && chown -R nginx:nginx /var/cache/nginx \
+    && chgrp -R 0 \
+        /usr/share/nginx/html \
+        /etc/nginx/conf.d \
+        /etc/nginx/templates \
+        /var/log/nginx \
+        /var/cache/nginx \
+    && chmod -R g+rwX \
+        /usr/share/nginx/html \
+        /etc/nginx/conf.d \
+        /etc/nginx/templates \
+        /var/log/nginx \
+        /var/cache/nginx \
     && touch /var/run/nginx.pid \
-    && chown -R nginx:nginx /var/run/ssl \
-    && chown -R nginx:nginx /var/run/nginx.pid \
-    && chown -R nginx:nginx /etc/nginx/templates \
-    && chown -R nginx:nginx /data
+    && chgrp -R 0 \
+        /var/run/ssl \
+        /var/run/nginx.pid \
+        /etc/nginx/templates \
+        /data \
+    && chmod -R g+rwX \
+        /var/run/ssl \
+        /var/run/nginx.pid \
+        /etc/nginx/templates \
+        /data
 
 COPY nginxconf/nginx.conf /etc/nginx/nginx.conf
 
-USER nginx
+USER 1001:0
 
 EXPOSE 8080
 
