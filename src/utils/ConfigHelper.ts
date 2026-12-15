@@ -4,7 +4,7 @@
 
 /* global console, XMLHttpRequest */
 
-import { Config, Meeting } from "../models/Config";
+import type { Config, Meeting } from "../models/Config";
 const DefaultConfig: Config = {};
 
 export const getConfigXHR = function (callback: (config: Config, error: string) => void, configUrl?: string) {

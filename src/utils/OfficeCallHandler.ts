@@ -3,7 +3,7 @@
 //
 // SPDX-License-Identifier: MIT
 
-import { Config } from "../models/Config";
+import type { Config } from "../models/Config";
 import { bodyHasJitsiLink, combineBodyWithJitsiDiv, overwriteJitsiLinkDiv, combineBodyWithErrorDiv } from "../utils/DOMHelper";
 import { getMeetingConfig } from "../utils/ConfigHelper";
 

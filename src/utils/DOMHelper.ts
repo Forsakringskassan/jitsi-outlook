@@ -6,7 +6,7 @@
 /* global DOMParser, Document */
 
 import getLocalizedStrings from "../localization";
-import { Config, AdditionalLinks, AdditionalTexts, defaultFontFamily, defaultMeetJitsiUrl, defaultFontSize, defaultFontColor, PairList } from "../models/Config";
+import { type Config, type AdditionalLinks, type AdditionalTexts, defaultFontFamily, defaultMeetJitsiUrl, defaultFontSize, defaultFontColor, type PairList } from "../models/Config";
 import { videoCameraURI } from "./IconHelper";
 import { getJitsiUrl, getConfigUrl } from "./URLHelper";
 
