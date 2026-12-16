@@ -1,5 +1,5 @@
 # 1.30-alpine-slim
-FROM nginx@sha256:d5b3d2fdbfe20a4d187d3c72f4120a527d9151f3f26bcea791fc97c3103f4cd2
+FROM nginx@sha256:2192246648c6f5e77d39051cc572201eca0eb006a4bad0347eeab4768415b682
 
 ARG TAG=v1.0.0
 
