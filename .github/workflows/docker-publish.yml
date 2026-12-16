@@ -28,10 +28,11 @@ on:
         description: "NPM version to build dist from"
         require: false
         type: choice
-        default: "24.14.0"
+        default: "26.15.0"
         options:
-        - "24.14.0"
-        - "22.22.1"
+        - "26.15.0"
+        - "24.24.0"
+        - "22.24.0"
 
       short_version:
         description: "Build with short version paths"
