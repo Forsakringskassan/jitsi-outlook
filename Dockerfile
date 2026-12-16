@@ -1,4 +1,4 @@
-FROM nginx
+FROM nginx:d5b3d2fdbfe20a4d187d3c72f4120a527d9151f3f26bcea791fc97c3103f4cd2 # 1.30-alpine-slim
 
 ARG TAG=v1.0.0
 
