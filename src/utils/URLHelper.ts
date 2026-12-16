@@ -3,7 +3,7 @@
 //
 // SPDX-License-Identifier: MIT
 
-import { Config, defaultMeetJitsiUrl, PairList } from "../models/Config";
+import { type Config, defaultMeetJitsiUrl, type PairList } from "../models/Config";
 
 export const getRandomRoomName = (): string => {
   const randomChars = "abcdefghijklmnopqrstuvwxyz0123456789";

@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT
 const configUrl = new URL('./config.json', window.location.href).href;
 import { loadConfig } from "../utils/ConfigHelper";
-import { Config, AddinConfig } from "../models/Config";
+import type { Config, AddinConfig } from "../models/Config";
 import { addMeeting } from "../utils/OfficeCallHandler";
 
 /* global console */
