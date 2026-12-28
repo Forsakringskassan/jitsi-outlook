@@ -3,7 +3,6 @@
 //
 // SPDX-License-Identifier: MIT
 
-/* eslint-disable no-undef */
 module.exports = {
   moduleNameMapper: {
     "^uuid$": "uuid",

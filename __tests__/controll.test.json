@@ -1,13 +1,13 @@
 {
   "$schema": "../schemas/config.schema.json",
   "baseUrl": "https://meet.jit.si",
-  "locationString": {"default": "string"},
+  "locationString": { "default": "string" },
   "globalAdditionalTexts": [
     {
       "texts": [
         {
           "addNewLine": false,
-          "text": {"default": ""}
+          "text": { "default": "" }
         }
       ]
     }

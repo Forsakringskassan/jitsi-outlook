@@ -15,24 +15,12 @@
     "removeComments": false,
     "sourceMap": true,
     "target": "es6",
-    "types": [
-      "node",
-      "office-js",
-      "jest"
-    ],
-    "lib": [
-      "es7",
-      "dom"
-    ],
+    "types": ["node", "office-js", "jest"],
+    "lib": ["es7", "dom"],
     "pretty": true,
-    "typeRoots": [
-      "node_modules/@types"
-    ]
+    "typeRoots": ["node_modules/@types"]
   },
-  "exclude": [
-    "node_modules",
-    "dist"
-  ],
+  "exclude": ["node_modules", "dist"],
   "compileOnSave": false,
   "buildOnSave": false,
   "ts-node": {

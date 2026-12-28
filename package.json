@@ -36,15 +36,16 @@
     "@babel/core": "^8.1.7",
     "@babel/preset-env": "^8.1.5",
     "@babel/preset-typescript": "^8.1.5",
+    "@eslint/json": "^2.1.2",
     "@jridgewell/source-map": "^0.3.11",
     "@types/jest": "^30.0.0",
     "@types/office-js": "^1.0.610",
     "@types/office-runtime": "^1.0.40",
-    "acorn": "^8.19.0",
+    "@typescript/native": "npm:typescript@^7.0.2",
+    "acorn": "^8.19.2",
     "babel-loader": "^10.1.1",
     "copy-webpack-plugin": "^14.0.0",
     "eslint-plugin-jest": "^29.17.5",
-    "eslint-plugin-json": "^5.0.0",
     "eslint-plugin-office-addins": "^4.0.7",
     "file-loader": "^6.2.0",
     "html-loader": "^5.1.0",
@@ -63,7 +64,7 @@
     "source-map-loader": "^5.0.0",
     "ts-loader": "^9.6.2",
     "ts-node": "^10.9.2",
-    "typescript": "^7.0.2",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
     "webpack": "^5.113.0",
     "webpack-cli": "^7.3.1",
     "webpack-dev-server": "6.2.1",
@@ -75,6 +76,21 @@
     ],
     "tabWidth": 2,
     "printWidth": 200
+  },
+  "overrides": {
+    "babel-preset-current-node-syntax": {
+      "@babel/core": "$@babel/core"
+    },
+    "eslint-plugin-jest": {
+      "typescript": "$typescript"
+    },
+    "@azure/msal-node": "^7.1.0",
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.0",
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.8",
+    "parse5": "^8.1.1",
+    "tar": "^8.0.2"
   },
   "browserslist": [
     "ie 11"

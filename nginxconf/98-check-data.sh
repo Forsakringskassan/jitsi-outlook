@@ -27,19 +27,19 @@ for folder in ${folders}; do
     case $folder in
         manifests)
             entrypoint_log "$ME: info: Merge /data/$folder into /usr/share/nginx/html/$folder/$VERSION."
-            cp -r /data/manifests/* /usr/share/nginx/html/manifests/${VERSION}
+            cp -rL /data/manifests/* /usr/share/nginx/html/manifests/${VERSION}
             ;;
         assets)
             entrypoint_log "$ME: info: Merge /data/$folder into /usr/share/nginx/html/plugin/$VERSION/$folder."
-            cp -r /data/assets/* /usr/share/nginx/html/plugin/${VERSION}/assets
+            cp -rL /data/assets/* /usr/share/nginx/html/plugin/${VERSION}/assets
             ;;
         configs)
             entrypoint_log "$ME: info: Merge /data/$folder into /usr/share/nginx/html/$folder."
-            cp -r /data/configs/* /usr/share/nginx/html/configs
+            cp -rL /data/configs/* /usr/share/nginx/html/configs
             ;;
         commandConfig)
             entrypoint_log "$ME: info: Merge /data/$folder/config.json into /usr/share/nginx/html/plugin/$VERSION/config.json."
-            cp /data/commandConfig/config.json /usr/share/nginx/html/plugin/${VERSION}/config.json
+            cp -L /data/commandConfig/config.json /usr/share/nginx/html/plugin/${VERSION}/config.json
             ;;
         *)
             entrypoint_log "$ME: warn: Unknown folder, /data/$folder, continues."

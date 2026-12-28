@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/config.schema.json",
   "baseUrl": "https://meet.jit.si",
-  "locationString": {"default": "string"},
+  "locationString": { "default": "string" },
   "meetings": [
     {
       "type": "StandardMeeting",
@@ -9,7 +9,7 @@
         "config.startWithAudioMuted": true,
         "config.startWithVideoMuted": true
       },
-      "meetingHeader": {"default": "Test Meeting"},
+      "meetingHeader": { "default": "Test Meeting" },
       "additionalTexts": [
         {
           "fontSize": "12px",
@@ -18,12 +18,12 @@
           "texts": [
             {
               "addNewLine": true,
-              "text": {"default": "Test this meeting"}
+              "text": { "default": "Test this meeting" }
             },
             {
               "addNewLine": false,
-              "text": {"default": "Url to wikipedia"},
-              "url": {"default": "https://wikipedia.com"}
+              "text": { "default": "Url to wikipedia" },
+              "url": { "default": "https://wikipedia.com" }
             }
           ]
         }

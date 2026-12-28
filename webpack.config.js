@@ -3,16 +3,11 @@
 //
 // SPDX-License-Identifier: MIT
 
-/* eslint-disable no-undef */
-/* eslint-disable @typescript-eslint/no-require-imports */
-/* eslint-disable no-control-regex */
-
 const buildSettings = require("./buildSettings.json");
 const devCerts = require("office-addin-dev-certs");
 const CopyWebpackPlugin = require("copy-webpack-plugin");
 const HtmlWebpackPlugin = require("html-webpack-plugin");
 const path = require("path");
-const { DefinePlugin } = require("webpack");
 
 async function getHttpsOptions() {
   const httpsOptions = await devCerts.getHttpsServerOptions();
@@ -91,7 +86,7 @@ module.exports = async (env, options) => {
         patterns: [
           {
             from: "src/commands/config.json",
-            to: "config.json"
+            to: "config.json",
           },
           {
             from: "assets/*",
@@ -126,7 +121,7 @@ module.exports = async (env, options) => {
       new HtmlWebpackPlugin({
         filename: "commands.html",
         template: "./src/commands/commands.html",
-        chunks: ["pollyfill", "commands"],
+        chunks: ["polyfill", "commands"],
       }),
     ],
     devServer: {
