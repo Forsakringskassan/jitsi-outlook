@@ -23,12 +23,12 @@ repos:
         name: eslint
         entry: npx eslint --max-warnings=0 --no-warn-ignored
         language: system
-        files: \.([jt]sx?|json)$ # Targets .js, .jsx, .ts, and .tsx
+        files: \.([jt]sx?|json)$
         types: [file]
       - id: prettier
         name: prettier
         entry: npx prettier --write --ignore-unknown
         language: system
         types: [file]
-        files: \.(m?js|ts|json)$
+        files: \.(m?js|ts|json|yaml|xml)$
         exclude: ^(node_modules|dist|build|\.vscode|\.github)/
