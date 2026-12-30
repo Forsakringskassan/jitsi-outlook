@@ -168,9 +168,9 @@
     "additionalLink": {
       "type": "object",
       "properties": {
-        "fontSize": {"$ref": "#/$defs/fontSize"},
-        "fontFamily": {"$ref": "#/$defs/fontFamily"},
-        "fontColor": {"$ref": "#/$defs/fontColor"},
+        "fontSize": { "$ref": "#/$defs/fontSize" },
+        "fontFamily": { "$ref": "#/$defs/fontFamily" },
+        "fontColor": { "$ref": "#/$defs/fontColor" },
         "text": {
           "type": "object",
           "description": "The text to display for the link",
@@ -190,10 +190,10 @@
     "additionalTexts": {
       "type": "object",
       "properties": {
-        "fontSize": {"$ref": "#/$defs/fontSize"},
-        "fontFamily": {"$ref": "#/$defs/fontFamily"},
-        "fontColor": {"$ref": "#/$defs/fontColor"},
-        "texts": {"$ref": "#/$defs/Texts"}
+        "fontSize": { "$ref": "#/$defs/fontSize" },
+        "fontFamily": { "$ref": "#/$defs/fontFamily" },
+        "fontColor": { "$ref": "#/$defs/fontColor" },
+        "texts": { "$ref": "#/$defs/Texts" }
       },
       "required": ["texts"],
       "additionalProperties": false
